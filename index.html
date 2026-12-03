@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0d0b0b">
+    <title>Doc’s Pizzaria – Delivery em Fortaleza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+  <div class="navw">
+    <nav>
+      <a href="#inicio" class="logo"></a>
+      <a class="l on" href="#inicio">Início</a>
+      <a class="l" href="#cardapio">Cardápio</a>
+      <a class="l" href="#insta">Insta</a>
+      <a class="l" href="#local">Local</a>
+      <a class="btn" href="https://app.thelinksti.com.br/docspizzaria" rel="noopener">Pedir</a>
+    </nav>
+  </div>
+
+  <header id="inicio">
+    <div class="hs">
+      <div class="bg" style="--img:var(--i-bbq)"></div> 
+        <div class="hc">
+          <span class="tag">Promoção · terça a sexta</span>
+          <h1>2 Pizzas G + refri 1L grátis</h1>
+          <p>Compre duas pizzas grandes e leve o refrigerante de 1 litro de brinde.</p>
+        <div class="acoes">
+          <a class="btn" href="https://app.thelinksti.com.br/docspizzaria?comboId=3769072#produto" rel="noopener">Pedir agora</a>
+          <button class="btn ln" data-promo>Como funciona</button>
+        </div>
+      </div>
+    </div>
+    <div class="hs">
+      <div class="bg" style="--img:var(--i-marg)"></div>
+      <!-- dsad -->
+        <div class="hc">
+          <span class="tag">Monte do seu jeito</span>
+          <h1>Pizza com até 4 sabores</h1>
+          <p>Escolha seus sabores e monte a pizza perfeita. A partir de R$ 49,99.</p>
+          <div class="acoes">
+            <a class="btn" href="https://app.thelinksti.com.br/docspizzaria?id=282885#produto" rel="noopener">Pedir agora</a>
+            <a class="btn ln" href="#cardapio">Ver cardápio</a>
+        </div>
+      </div>
+    </div>
+    <div class="hs">
+      <div class="bg" style="--img:var(--i-suco-hero)"></div>
+      <!-- sds -->
+      <div class="hc">
+        <span class="tag">Novidade</span>
+        <h1>Suco Arupi gelado</h1>
+        <p>Escolha o sabor ao pedir. Garrafa de 1L por R$ 11,99 e de 300ml por R$ 5,99.</p>
+        <div class="acoes">
+          <a class="btn" href="https://app.thelinksti.com.br/docspizzaria?id=5233311#produto" rel="noopener">Pedir agora</a>
+          <a class="btn ln" href="#bebidas">Ver bebidas</a>
+        </div>
+      </div>
+    </div>
+    <div class="dots" id="hdots"></div>
+  </header>
+
+  <section class="s" id="cardapio">
+    <h2 class="b">Cardápio</h2>
+    <p class="sub">Toque na promoção para entender como funciona.</p>
+    <button class="promo rv" data-promo>
+      <span class="n">2</span>
+      <span>
+        <h3>Pizzas G + refri 1L grátis</h3>
+        <p>Válido de terça a sexta · toque para saber mais</p>
+      </span>
+      <span class="mais">›</span>
+    </button>
+    <div class="grade" id="pizzas"></div>
+  </section>
+
+  <section class="s" id="bebidas">
+    <h2 class="b2">Bebidas</h2>
+    <p class="sub">Para acompanhar sua pizza.</p>
+    <div class="grade" id="drinks"></div>
+  </section>
+
+  <section class="s" id="insta">
+    <h2 class="b2">Nosso Instagram</h2>
+    <p class="sub">Bastidores e novidades de 
+      <a href="https://www.instagram.com/docspizzaria_oficial" target="_blank" rel="noopener">
+        <b>@docspizzaria_oficial</b>
+      </a>
+    </p>
+    <div class="ig" id="ig">
+      <button class="som" id="som" aria-label="Ligar som">🔇</button>
+      <button class="ar p" id="ip" aria-label="Anterior">‹</button>
+      <button class="ar nx" id="in" aria-label="Próximo">›</button>
+    </div>
+    <div class="dots" id="idots"></div>
+  </section>
+
+  <section class="s" id="local">
+    <h2 class="b2">Onde estamos</h2>
+    <p class="sub">Rua Vinte e Quatro de Maio, 114 · Planalto Ayrton Senna, Fortaleza</p>
+    <div class="mapa">
+      <iframe title="Mapa da Doc’s Pizzaria" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Rua+Vinte+e+Quatro+de+Maio+114,+Planalto+Ayrton+Senna,+Fortaleza&amp;z=16&amp;output=embed"></iframe>
+    </div>
+    <div class="loc">
+      <div class="cx">
+        <h3>Horário</h3>
+        <span class="st" id="st"></span>
+        <p data-d="2,3,4,5">Terça a sexta: 18h às 23h30</p>
+        <p data-d="6,0">Sábado e domingo: 18h às 23h</p>
+        <p data-d="1">Segunda-feira: fechado</p>
+      </div>
+      <div class="cx">
+        <h3>Como chegar</h3>
+        <p>Abra no Maps e siga a rota até a pizzaria.</p>
+        <br>
+        <a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua+Vinte+e+Quatro+de+Maio+114+Planalto+Ayrton+Senna+Fortaleza" target="_blank" rel="noopener">Abrir no Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="in">
+      <div class="logo g"></div>
+      <p>Rua Vinte e Quatro de Maio, 114 · Planalto Ayrton Senna, Fortaleza</p>
+      <p>WhatsApp: 
+        <a class="t" href="https://wa.me/5585992354239" rel="noopener">(85) 99235-4239</a>
+      </p>
+      <p>Instagram: 
+        <a class="t" href="https://www.instagram.com/docspizzaria_oficial" target="_blank" rel="noopener">@docspizzaria_oficial</a>
+      </p>
+      <a class="btn" href="https://app.thelinksti.com.br/docspizzaria" rel="noopener">Pedir agora</a>
+      <small>© 2026 Doc’s Pizzaria. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Como funciona a promoção">
+    <div class="box">
+      <button class="x" id="fechar" aria-label="Fechar">✕</button>
+      <span class="tag">Promoção</span>
+      <h2>2 Pizzas G + refri 1L grátis</h2>
+      <p>Peça duas pizzas grandes e ganhe um refrigerante de 1 litro, sem pagar nada a mais por ele.</p>
+      <ol>
+        <li>Toque em “Pedir agora”.</li>
+        <li>Escolha as duas pizzas grandes (G).</li>
+        <li>O refrigerante de 1L entra de brinde no seu pedido.</li>
+      </ol>
+      <p class="nota">Válido de terça a sexta.</p>
+      <a class="btn" href="https://app.thelinksti.com.br/docspizzaria" rel="noopener">Pedir agora</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  </body>
+</html>
